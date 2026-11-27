@@ -42,5 +42,6 @@ studying the performance of LSTM (Working Memory Connections) and transformer ar
 - [**Proposta Inicial**](proposta.html)
 - [**Repositório**](https://github.com/cosineblast/learn-it-up)
 - [**Logs de Desenvolvimento**](journal.html)
+- [**Early Access do Projeto**](https://pumpgen.cosineblast.xyz)
 
 	
