@@ -40,7 +40,7 @@ for source_file in source_files do
 
   # generate page body.
   # the lua filter replaces /abc.html with $WEBROOT/abc.html
-  `pandoc --lua-filter="filter.lua" #{source_file} -o "#{body_file}" --mathml`
+  `pandoc --lua-filter="filter.lua" #{source_file} -o "#{body_file}" --math-method=mathml`
 
   result = template.gsub '$STUFF', `cat "#{body_file}"`
 
