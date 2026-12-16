@@ -1,9 +1,11 @@
 
 # Learn it Up
 
-Trabalho de Conclusão de Curso do Bacharelado em Ciência da Computação
+Trabalho de Conclusão de Curso do Bacharelado em Ciência da Computação.
 
-- **Aluno:** Renan Ribeiro Marcelino
+Capstone Project for Bachelor's Degree in Compute Science.
+
+- **Student:** Renan Ribeiro Marcelino
 - **Supervisor:** Ronaldo Fumio Hashimoto
 
 # Resumo
@@ -39,9 +41,10 @@ studying the performance of LSTM (Working Memory Connections) and transformer ar
 
 # Links
 
-- [**Proposta Inicial**](proposta.html)
-- [**Repositório**](https://github.com/cosineblast/learn-it-up)
-- [**Logs de Desenvolvimento**](journal.html)
+- [**Initial Proposal**](proposta.html)
+- [**Repository**](https://github.com/cosineblast/learn-it-up)
+- [**Development Logs**](journal.html)
 - [**Early Access do Projeto**](https://pumpgen.cosineblast.xyz)
+- [**Monograph**](/essay.pdf)
 
 	
